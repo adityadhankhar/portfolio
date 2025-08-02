@@ -1,0 +1,184 @@
+@font-face {
+    font-family: 'TT Fors';
+    src: url('../fonts/TT-Fors-Regular.woff2') format('woff2');
+  }
+  
+  body {
+    font-family: 'TT Fors', sans-serif;
+    margin: 0;
+    background: #fff8ed;
+    color: #393636;
+  }
+  
+  header {
+    background: #3a4f63;
+    padding: 1em;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+  }
+  
+  .nav-links li {
+    display: inline;
+    margin: 0 1em;
+  }
+  
+  .nav-links a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .hero, .about, .projects, .contact {
+    padding: 2em;
+    text-align: center;
+  }
+
+  .projects p {
+    margin-bottom: 3em; /* Adds space below the paragraph */
+  }
+  
+  .hero img {
+    max-width: 100%;
+    height: auto;
+    width: 200px; /* Adjust this value as needed */
+    border-radius: 50%; /* Optional: Makes the image circular */
+  }
+
+  .hero .container {
+    display: flex;
+    gap: 0px; /* Space between columns */
+    align-items: flex-start; /* Align columns at the top */
+  }
+
+  .left-column {
+    flex: 2; /* Makes the left column take twice the space of the right column */
+    padding-left: 10em; 
+  }
+  
+  .right-column {
+    flex: 1; /* Makes the right column take half the space of the left column */
+    padding-right: 15em; 
+  }
+
+  .left-column img {
+    max-width: 100%;
+    height: auto;
+    width: 1000px;
+    border-radius: 50%; /* Makes the image circular */
+  }
+
+  .left-column h2 {
+    margin-top: 10px;
+    font-size: 1.5rem;
+  }
+
+  .social-media a {
+    display: block; /* Each link on a new line */
+    margin-top: 5px;
+    text-decoration: none;
+    color: #0077b5; /* Example: LinkedIn blue */
+  }
+
+  .right-column h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+  }
+
+  .right-column p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  
+  .about img {
+    width: 200px;
+    border-radius: 100px;
+    margin-bottom: 1em;
+  }
+  
+  .gallery {
+    display: flex;
+    gap: 3em;
+    flex-wrap: wrap;
+    justify-content: center;
+    position: relative;
+  }
+  
+  .gallery-item {
+    position: relative;
+    overflow: hidden; /* Ensures the image doesn't overflow the container */
+    width: 300px; /* Fixed width for the square box */
+    height: 300px; /* Fixed height for the square box */
+    border: 1px solid #393636;
+    border-radius: 10px;
+  }
+  
+  .gallery img {
+    width: 100%; /* Makes the image fill the container's width */
+    height: 100%; /* Makes the image fill the container's height */
+    object-fit: cover; /* Ensures the image maintains its aspect ratio while filling the box */
+    transition: opacity 0.3s ease; /* Fade-out effect */
+  }
+  
+  .gallery img:hover {
+    opacity: 0.7; /* Slight fade-out on hover */
+  }
+  
+  .gallery-item .project-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+    color: white;
+    text-align: center;
+    padding: 0.5em;
+    font-size: 1rem;
+    opacity: 0; /* Initially hidden */
+    transition: opacity 0.3s ease; /* Smooth fade-in effect */
+  }
+  
+  .gallery-item:hover .project-title {
+    opacity: 1; /* Show the text box on hover */
+  }
+
+
+  .logo a {
+    font-size: 1.4rem;
+    text-decoration: none; /* Removes underline */
+    color: inherit; /* Matches the surrounding text color */
+  }
+
+  .downloads {
+    padding: 2em;
+    text-align: center;
+  }
+  
+  .download-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .download-list li {
+    margin: 1em 0;
+  }
+  
+  .download-list a {
+    font-weight: bold;
+    color: #2273f3;
+    text-decoration: none;
+    border: 2px solid #2273f3;
+    padding: 0.5em 1em;
+    border-radius: 8px;
+    display: inline-block;
+    transition: background 0.3s;
+  }
+  
+  .download-list a:hover {
+    background: #2273f3;
+    color: white;
+  }
+
